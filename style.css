@@ -1,0 +1,237 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Roboto", sans-serif;
+            color: #222;
+            background: #f7f7f7;
+            line-height: 1.6;
+        }
+
+        /* ---------- Header ---------- */
+        header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #1e3a8a;
+            color: #fff;
+            padding: 14px 24px;
+        }
+
+        header img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: #fff;
+        }
+
+        header strong {
+            font-size: 1.3rem;
+        }
+
+        .logo{
+
+            box-shadow: 3px 0 3px 0 rgba(238, 237, 240, 0.752);
+            cursor: pointer;
+        }
+
+        /* ---------- Menu ---------- */
+        nav {
+            background: #14285f;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav a {
+            display: block;
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 22px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: #1e3a8a;
+            border-radius: 4px;
+            box-shadow: 1px 0 1px 0 rgba(238, 237, 240, 0.752);
+        }
+        .paragrafo {
+            text-align: center;
+            background: #fff;
+            padding: 20px;
+            border-left: 5px solid #1e3a8a;
+            border-radius: 8px;
+        }
+        .serviço {
+            margin-top: 50px;
+            text-align: center;
+        }
+        #legenda {
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+       
+
+        /* ---------- Sections ---------- */
+        section {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 50px 24px;
+        }
+
+        section h2 {
+            font-size: 1.8rem;
+            color: #1e3a8a;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        /* ---------- Carrossel ---------- */
+        #Servicos .carousel {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .carousel-track img {
+            min-width: 100%;
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .carousel button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            border: none;
+            font-size: 1.6rem;
+            padding: 8px 14px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .carousel button:hover {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        .prev { left: 10px; }
+        .next { right: 10px; }
+
+        .carousel p {
+            text-align: center;
+            margin-top: 12px;
+            color: #555;
+            font-style: italic;
+        }
+
+        /* ---------- Serviços (cards) ---------- */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            border-left: 5px solid #1e3a8a;
+            border-radius: 8px;
+            padding: 22px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h3 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+        }
+
+        /* ---------- Contato ---------- */
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .social a:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+            border: 2px solid rgba(0, 0, 0, 0.08)
+        }
+
+        .social svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        .social .facebook svg { fill: #1877f2; }
+        .social .instagram svg { fill: #e1306c; }
+        .social .gmail svg { fill: #ea4335; }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background: #14285f;
+            color: #fff;
+            text-align: center;
+            padding: 24px;
+        }
+
+        .whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #25d366;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 30px;
+            margin: 12px 0;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        .whatsapp:hover {
+            transform: scale(1.05);
+        }
+
+        .whatsapp svg {
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+        }
+
+        footer small {
+            display: block;
+            margin-top: 10px;
+            opacity: 0.7;
+        }
