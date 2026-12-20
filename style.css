@@ -235,3 +235,13 @@
             margin-top: 10px;
             opacity: 0.7;
         }
+
+       @media (max-width: 500px){
+           .carousel-track img {
+        
+            height: 250px;
+           
+        }
+       }
+
+        
