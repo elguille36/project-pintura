@@ -21,6 +21,23 @@
             padding: 14px 24px;
         }
 
+        .mascote-fixo {
+          position: fixed;
+          right: 20px;
+          top:1.5rem;
+          bottom: 20px;
+          z-index: 9999;
+         width: 150px;
+       pointer-events: none;
+        }
+
+
+       .img-pintor{
+
+        width: 30%;
+        right: auto;
+       }
+
         header img {
             width: 48px;
             height: 48px;
@@ -196,7 +213,7 @@
 
         .social .facebook svg { fill: #1877f2; }
         .social .instagram svg { fill: #e1306c; }
-        .social .gmail svg { fill: #ea4335; }
+        .social .linkedin svg { fill: #023e8a; }
 
         /* ---------- Footer ---------- */
         footer {
@@ -204,6 +221,12 @@
             color: #fff;
             text-align: center;
             padding: 24px;
+        }
+
+        .img-whatsapp{
+
+            width: 10%;
+            align-items: right;
         }
 
         .whatsapp {
@@ -238,9 +261,18 @@
 
        @media (max-width: 500px){
            .carousel-track img {
-        
             height: 250px;
+        }
+            .mascote-fixo {
+             width: 20%;
+             right:1%;
+             bottom: 10px;
            
+        }
+
+        .img-pintor{
+
+            width: 50%;
         }
        }
 
