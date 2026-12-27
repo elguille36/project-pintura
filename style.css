@@ -18,7 +18,7 @@
             gap: 12px;
             background: #1e3a8a;
             color: #fff;
-            padding: 14px 24px;
+            padding: 0.7rem 1.7rem;
         }
 
         .mascote-fixo {
@@ -27,15 +27,21 @@
           top:1.5rem;
           bottom: 20px;
           z-index: 9999;
-         width: 150px;
-       pointer-events: none;
+          width: 10rem;
+          pointer-events: none;
         }
 
 
-       .img-pintor{
+        .img-pintor{
 
-        width: 30%;
+        width: 10%;
         right: auto;
+         position: absolute;
+         right: 1rem;
+         bottom: 0;
+         height: auto;
+         object-fit: contain;
+
        }
 
         header img {
@@ -221,12 +227,12 @@
             color: #fff;
             text-align: center;
             padding: 24px;
+        
         }
 
         .img-whatsapp{
 
-            width: 10%;
-            align-items: right;
+            width: 20%;
         }
 
         .whatsapp {
@@ -263,16 +269,17 @@
            .carousel-track img {
             height: 250px;
         }
-            .mascote-fixo {
+            /* .mascote-fixo {
              width: 20%;
              right:1%;
            
-        }
+        } */
 
         .img-pintor{
 
-            width: 50%;
+            width: 30%;
         }
+        
        }
 
         
